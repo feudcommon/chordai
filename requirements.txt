@@ -1,0 +1,12 @@
+# Python 3.11 (basic-pitch needs TensorFlow < 2.15.1 on 3.11+, which has no 3.12 wheels)
+demucs==4.1.0
+basic-pitch==0.4.0
+torch
+librosa
+numpy
+soundfile
+music21
+pretty_midi
+openai
+sentence-transformers
+pytest
